@@ -4,6 +4,8 @@
 
 # Repository Structure Standards
 
+## Naming Branches
+
 # Allowable Languages Standards
 
 # Comment Standards
