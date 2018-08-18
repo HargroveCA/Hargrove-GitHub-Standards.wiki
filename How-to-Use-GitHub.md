@@ -1,5 +1,5 @@
 # Leaning the GitHub Language
-GitHub is intended to allow multiple users to build and edit software tools.  It's a very intuitive ecosystem... once you learn the language.  The most important words are **Repository, Branch, Commit, Pull Request, Issues, and Fork.**
+GitHub is intended to allow multiple users to build and edit software tools.  Once you learn the language, it's a very intuitive ecosystem.  The most important words are **Repository, Branch, Commit, Pull Request, Issues, and Fork.**
 
 ## Repository
 The repository is where all files associated with a tool are stored.  It's basically the entire development environment for a particular project.  If you wanted to start building a new tool, you'd create a new repository. If you wanted to download or edit a current tool, you'd visit that specific repository. 
