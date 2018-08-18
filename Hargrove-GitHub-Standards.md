@@ -6,6 +6,8 @@
 
 ## Naming Branches
 
+## Commit Messages
+
 # Allowable Languages Standards
 
 # Comment Standards
