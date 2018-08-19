@@ -1,6 +1,6 @@
-Welcome to the Hargrove GitHub Wiki.  Use the links below (or in the sidebar to the right) to navigate through the information.
+Welcome to the Hargrove GitHub Wiki.  Use the links below (or in the sidebar to the right) to navigate.
 
-When you have finished taking it all in email Thomas Roth TRoth@hargrove-epc.com, Corey Broussard CBroussard@hargrove-epc.com, or Chase Brumfield Cbrumfield@hargrove-epc.com for permission to begin participating and contributing.
+When you've finished soaking it all in, email Thomas Roth TRoth@hargrove-epc.com, Corey Broussard CBroussard@hargrove-epc.com, or Chase Brumfield Cbrumfield@hargrove-epc.com for permission to begin participating and contributing.
 
 1. Current State of the Union
 2. Learn How to Use GitHub
