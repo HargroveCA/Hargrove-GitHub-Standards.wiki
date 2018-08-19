@@ -4,7 +4,7 @@ When you've finished soaking it all in, email Thomas Roth TRoth@hargrove-epc.com
 
 [1. Learn How to Use GitHub](https://github.com/HargroveCA/Hargrove-GitHub-Standards/wiki/1.-How-to-Use-GitHub)
 
-[2. Review Hargrove GitHub Standards](https://github.com/HargroveCA/Hargrove-GitHub-Standards/wiki/2.-Hargrove-GitHub-Standards)
+[2. Hargrove GitHub Standards](https://github.com/HargroveCA/Hargrove-GitHub-Standards/wiki/2.-Hargrove-GitHub-Standards)
 
 [3. Review Current Hargrove Software Tools (Repositories)](https://github.com/HargroveCA/Hargrove-GitHub-Standards/wiki/3.-Hargrove-Software-Tools)
 
