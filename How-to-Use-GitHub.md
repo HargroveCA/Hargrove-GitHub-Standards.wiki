@@ -1,4 +1,4 @@
-# Leaning the GitHub Language
+# Learning the GitHub Language
 GitHub is intended to allow multiple users to build and edit software tools.  Once you learn the language, it's a very intuitive ecosystem.  The most important words are **Repository, Branch, Commit, Pull Request, Issues, and Fork.**
 
 ## Repository
