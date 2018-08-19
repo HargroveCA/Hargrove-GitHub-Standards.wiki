@@ -4,6 +4,8 @@ GitHub is intended to allow multiple users to build and edit software tools.  On
 ## Repository
 The repository is where all files associated with a tool are stored.  It's basically the entire development environment for a particular project.  If you wanted to start building a new tool, you'd create a new repository. If you wanted to download or edit a current tool, you'd visit that specific repository. 
 
+[Repository Image](https://github.com/HargroveCA/Hargrove-GitHub-Standards/blob/master/Images/Repositories.png?raw=true)
+
 ## Branch
 A branch is used to experiment and add new changes or features to a repository.  A branch is basically a copy of the current, deployed version of a repository (also known as the **MASTER BRANCH**).  Creating a branch allows you to edit a tool/repository without affecting the released version (or other teammates' branches).  
 
