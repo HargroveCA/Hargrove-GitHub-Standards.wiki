@@ -8,9 +8,9 @@
 ## Commit Descriptions
 
 # Necessary Documentation
-##ReadMe Files
-##Uploading Images
-##Creating How To's
+## ReadMe Files
+## Uploading Images
+## Creating How To's
 
 # Allowable Programming Languages
 ## Code Comment Standards
