@@ -6,6 +6,6 @@ When you've finished soaking it all in, email Thomas Roth TRoth@hargrove-epc.com
 
 [2. Hargrove GitHub Standards](https://github.com/HargroveCA/Hargrove-GitHub-Standards/wiki/2.-Hargrove-GitHub-Standards)
 
-[3. Review Current Hargrove Software Tools (Repositories)](https://github.com/HargroveCA/Hargrove-GitHub-Standards/wiki/3.-Hargrove-Software-Tools)
+[3. Hargrove Software Tools (Repositories)](https://github.com/HargroveCA/Hargrove-GitHub-Standards/wiki/3.-Hargrove-Software-Tools)
 
 [4. Current State of the Union](https://github.com/HargroveCA/Hargrove-GitHub-Standards/wiki/4.-Current-State-of-The-Union)
